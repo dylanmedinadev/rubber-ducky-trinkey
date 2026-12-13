@@ -1,3 +1,8 @@
+# button_demo.py
+# Types a message only when the BOOT button is pressed,
+# instead of running every time the board is plugged in.
+# Run on your own computer only.
+
 import time
 import board
 import digitalio
@@ -5,7 +10,7 @@ import usb_hid
 from adafruit_hid.keyboard import Keyboard
 from adafruit_hid.keyboard_layout_us import KeyboardLayoutUS
 
-# Button on the Trinkey (pressed = False because of the pull-up)
+# BOOT button on the Trinkey. Reads False when pressed (pull-up).
 button = digitalio.DigitalInOut(board.BUTTON)
 button.switch_to_input(pull=digitalio.Pull.UP)
 
